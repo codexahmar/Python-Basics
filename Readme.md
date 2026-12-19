@@ -15,13 +15,16 @@ The goal is to build a strong foundation in Python through simple examples, hand
 - Dictionaries
 - Tuples and Sets
 - Functions
+- Modules and Packages
+- Working with Data (APIs, Pandas, and Matplotlib)
 
 *More topics will be added as I progress.*
 
 ## Repository Structure
 
 ```text
-python-basics/
+python-for-ai/
+└── 01-python-basics/
     ├── 01_variables_and_data_types.py
     ├── 02_operators.py
     ├── 03_conditional_statements.py
@@ -29,7 +32,9 @@ python-basics/
     ├── 05_lists.py
     ├── 06_dictionaries.py
     ├── 07_tuples_and_sets.py
-    └── 08_functions.py
+    ├── 08_functions.py
+    ├── 09_modules_and_packages.py
+    └── 10_working_with_data.py
 ```
 
 ## My Goal
@@ -38,9 +43,8 @@ Learn Python step by step, strengthen problem-solving skills, and eventually app
 
 ## Progress
 
-Currently learning **Python Fundamentals**.
+Currently learning **Python Fundamentals and Working with Data**.
 
 ---
 
 This repository is continuously updated as I learn new concepts and practice Python.
-
